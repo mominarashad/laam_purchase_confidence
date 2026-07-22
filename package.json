@@ -1,0 +1,15 @@
+{
+  "name": "laam-purchase-confidence",
+  "version": "1.0.0",
+  "description": "LAAM Product Discovery & Purchase Confidence - Full Stack Assessment",
+  "scripts": {
+    "server": "cd server && node index.js",
+    "client": "cd client && npx vite --host",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "test": "cd server && npm test"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

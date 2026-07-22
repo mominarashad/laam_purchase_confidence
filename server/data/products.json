@@ -1,0 +1,300 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Emerald Silk Anarkali Suit",
+    "brand": "Khaadi",
+    "category": "Anarkali Suits",
+    "description": "Handcrafted emerald green silk anarkali with intricate gold zardozi embroidery on the bodice and hem. Includes matching dupatta with gota patti border.",
+    "fabric": "Pure Silk",
+    "occasion": "Wedding / Festive",
+    "images": [
+      "/images/anarkali-emerald-1.jpg",
+      "/images/anarkali-emerald-2.jpg"
+    ],
+    "basePrice": 18500,
+    "currency": "PKR",
+    "discount": { "percent": 15, "validUntil": "2026-08-15T00:00:00Z" },
+    "sizes": [
+      { "label": "XS", "available": true, "stock": 2 },
+      { "label": "S", "available": true, "stock": 5 },
+      { "label": "M", "available": true, "stock": 8 },
+      { "label": "L", "available": true, "stock": 3 },
+      { "label": "XL", "available": false, "stock": 0 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 3, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 5, "shippingCost": 250 },
+        { "city": "Islamabad", "estimatedDays": 4, "shippingCost": 200 },
+        { "city": "Other", "estimatedDays": 7, "shippingCost": 350 }
+      ],
+      "expressAvailable": true,
+      "expressSurcharge": 500,
+      "expressDaysReduction": 2
+    },
+    "returnPolicy": "7-day easy return if unused with tags attached",
+    "rating": 4.6,
+    "reviewCount": 124,
+    "tags": ["silk", "anarkali", "wedding", "embroidery", "green"]
+  },
+  {
+    "id": "prod_002",
+    "name": "Blush Pink Lawn Kurta Set",
+    "brand": "Sapphire",
+    "category": "Lawn Suits",
+    "description": "Lightweight blush pink lawn kurta with delicate floral print and pearl button detailing. Comes with printed chiffon dupatta and cambric trouser.",
+    "fabric": "Premium Lawn",
+    "occasion": "Casual / Eid",
+    "images": [
+      "/images/lawn-blush-1.jpg",
+      "/images/lawn-blush-2.jpg"
+    ],
+    "basePrice": 6490,
+    "currency": "PKR",
+    "discount": { "percent": 0, "validUntil": null },
+    "sizes": [
+      { "label": "XS", "available": false, "stock": 0 },
+      { "label": "S", "available": true, "stock": 12 },
+      { "label": "M", "available": true, "stock": 20 },
+      { "label": "L", "available": true, "stock": 15 },
+      { "label": "XL", "available": true, "stock": 6 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 2, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 4, "shippingCost": 200 },
+        { "city": "Islamabad", "estimatedDays": 3, "shippingCost": 150 },
+        { "city": "Other", "estimatedDays": 6, "shippingCost": 300 }
+      ],
+      "expressAvailable": true,
+      "expressSurcharge": 400,
+      "expressDaysReduction": 1
+    },
+    "returnPolicy": "7-day easy return if unused with tags attached",
+    "rating": 4.3,
+    "reviewCount": 89,
+    "tags": ["lawn", "kurta", "casual", "floral", "pink"]
+  },
+  {
+    "id": "prod_003",
+    "name": "Royal Blue Velvet Sherwani",
+    "brand": "Amir Adnan",
+    "category": "Sherwanis",
+    "description": "Royal blue velvet sherwani with antique gold thread work and handmade buttons. Perfect for groom or formal wedding events.",
+    "fabric": "Velvet",
+    "occasion": "Wedding / Formal",
+    "images": [
+      "/images/sherwani-blue-1.jpg",
+      "/images/sherwani-blue-2.jpg"
+    ],
+    "basePrice": 45000,
+    "currency": "PKR",
+    "discount": { "percent": 10, "validUntil": "2026-09-01T00:00:00Z" },
+    "sizes": [
+      { "label": "S", "available": true, "stock": 1 },
+      { "label": "M", "available": true, "stock": 3 },
+      { "label": "L", "available": true, "stock": 4 },
+      { "label": "XL", "available": true, "stock": 2 },
+      { "label": "XXL", "available": false, "stock": 0 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 4, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 6, "shippingCost": 300 },
+        { "city": "Islamabad", "estimatedDays": 5, "shippingCost": 250 },
+        { "city": "Other", "estimatedDays": 8, "shippingCost": 500 }
+      ],
+      "expressAvailable": false,
+      "expressSurcharge": 0,
+      "expressDaysReduction": 0
+    },
+    "returnPolicy": "Exchange only within 3 days for size issues",
+    "rating": 4.8,
+    "reviewCount": 56,
+    "tags": ["velvet", "sherwani", "wedding", "groom", "blue", "formal"]
+  },
+  {
+    "id": "prod_004",
+    "name": "Ivory Chiffon Saree",
+    "brand": "Maria B",
+    "category": "Sarees",
+    "description": "Elegant ivory chiffon saree with hand-embellished sequin border and matching blouse piece. Lightweight and easy to drape.",
+    "fabric": "Chiffon",
+    "occasion": "Party / Festive",
+    "images": [
+      "/images/saree-ivory-1.jpg",
+      "/images/saree-ivory-2.jpg"
+    ],
+    "basePrice": 12800,
+    "currency": "PKR",
+    "discount": { "percent": 20, "validUntil": "2026-07-31T00:00:00Z" },
+    "sizes": [
+      { "label": "Free Size", "available": true, "stock": 7 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 3, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 5, "shippingCost": 250 },
+        { "city": "Islamabad", "estimatedDays": 4, "shippingCost": 200 },
+        { "city": "Other", "estimatedDays": 7, "shippingCost": 350 }
+      ],
+      "expressAvailable": true,
+      "expressSurcharge": 450,
+      "expressDaysReduction": 2
+    },
+    "returnPolicy": "7-day easy return if unused with tags attached",
+    "rating": 4.5,
+    "reviewCount": 203,
+    "tags": ["chiffon", "saree", "party", "ivory", "sequin"]
+  },
+  {
+    "id": "prod_005",
+    "name": "Sage Green Organza Dupatta Set",
+    "brand": "Agha Noor",
+    "category": "Dupatta Sets",
+    "description": "Sage green organza dupatta with hand-painted floral motifs and scalloped edges. Paired with a plain silk kurta and trouser.",
+    "fabric": "Organza / Silk",
+    "occasion": "Eid / Semi-Formal",
+    "images": [
+      "/images/dupatta-sage-1.jpg",
+      "/images/dupatta-sage-2.jpg"
+    ],
+    "basePrice": 9200,
+    "currency": "PKR",
+    "discount": { "percent": 0, "validUntil": null },
+    "sizes": [
+      { "label": "S", "available": true, "stock": 4 },
+      { "label": "M", "available": true, "stock": 9 },
+      { "label": "L", "available": true, "stock": 6 },
+      { "label": "XL", "available": false, "stock": 0 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 2, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 4, "shippingCost": 200 },
+        { "city": "Islamabad", "estimatedDays": 3, "shippingCost": 150 },
+        { "city": "Other", "estimatedDays": 5, "shippingCost": 300 }
+      ],
+      "expressAvailable": true,
+      "expressSurcharge": 350,
+      "expressDaysReduction": 1
+    },
+    "returnPolicy": "7-day easy return if unused with tags attached",
+    "rating": 4.4,
+    "reviewCount": 67,
+    "tags": ["organza", "dupatta", "eid", "green", "hand-painted"]
+  },
+  {
+    "id": "prod_006",
+    "name": "Crimson Bridal Lehenga",
+    "brand": "HSY",
+    "category": "Lehengas",
+    "description": "Luxurious crimson bridal lehenga with heavy dabka and pearl embroidery. Hand-stitched with over 200 hours of artisan work. Includes lehenga, choli, and dual dupatta.",
+    "fabric": "Raw Silk / Net",
+    "occasion": "Bridal",
+    "images": [
+      "/images/lehenga-crimson-1.jpg",
+      "/images/lehenga-crimson-2.jpg"
+    ],
+    "basePrice": 285000,
+    "currency": "PKR",
+    "discount": { "percent": 0, "validUntil": null },
+    "sizes": [
+      { "label": "S", "available": false, "stock": 0 },
+      { "label": "M", "available": true, "stock": 1 },
+      { "label": "L", "available": true, "stock": 1 },
+      { "label": "Custom", "available": true, "stock": 99 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 14, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 16, "shippingCost": 0 },
+        { "city": "Islamabad", "estimatedDays": 15, "shippingCost": 0 },
+        { "city": "Other", "estimatedDays": 20, "shippingCost": 0 }
+      ],
+      "expressAvailable": false,
+      "expressSurcharge": 0,
+      "expressDaysReduction": 0
+    },
+    "returnPolicy": "Custom orders are non-returnable. Standard sizes exchangeable within 3 days.",
+    "rating": 4.9,
+    "reviewCount": 31,
+    "tags": ["bridal", "lehenga", "crimson", "heavy", "silk", "wedding"]
+  },
+  {
+    "id": "prod_007",
+    "name": "Teal Cotton Shalwar Kameez",
+    "brand": "Gul Ahmed",
+    "category": "Shalwar Kameez",
+    "description": "Everyday teal cotton shalwar kameez with minimalist embroidery on neckline. Comfortable and breathable for daily wear.",
+    "fabric": "Cotton",
+    "occasion": "Daily Wear",
+    "images": [
+      "/images/kameez-teal-1.jpg",
+      "/images/kameez-teal-2.jpg"
+    ],
+    "basePrice": 3990,
+    "currency": "PKR",
+    "discount": { "percent": 25, "validUntil": "2026-08-10T00:00:00Z" },
+    "sizes": [
+      { "label": "XS", "available": true, "stock": 15 },
+      { "label": "S", "available": true, "stock": 22 },
+      { "label": "M", "available": true, "stock": 30 },
+      { "label": "L", "available": true, "stock": 18 },
+      { "label": "XL", "available": true, "stock": 10 },
+      { "label": "XXL", "available": true, "stock": 5 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 1, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 3, "shippingCost": 150 },
+        { "city": "Islamabad", "estimatedDays": 2, "shippingCost": 100 },
+        { "city": "Other", "estimatedDays": 5, "shippingCost": 250 }
+      ],
+      "expressAvailable": true,
+      "expressSurcharge": 300,
+      "expressDaysReduction": 1
+    },
+    "returnPolicy": "7-day easy return if unused with tags attached",
+    "rating": 4.1,
+    "reviewCount": 312,
+    "tags": ["cotton", "shalwar kameez", "daily", "teal", "casual"]
+  },
+  {
+    "id": "prod_008",
+    "name": "Mauve Embroidered Gharara",
+    "brand": "Élan",
+    "category": "Gharara Sets",
+    "description": "Soft mauve gharara set with threadwork embroidery and mirror accents. Features a short kurta with bell sleeves and flared gharara pants.",
+    "fabric": "Organza / Jamawar",
+    "occasion": "Mehndi / Festive",
+    "images": [
+      "/images/gharara-mauve-1.jpg",
+      "/images/gharara-mauve-2.jpg"
+    ],
+    "basePrice": 22000,
+    "currency": "PKR",
+    "discount": { "percent": 10, "validUntil": "2026-08-20T00:00:00Z" },
+    "sizes": [
+      { "label": "S", "available": true, "stock": 3 },
+      { "label": "M", "available": true, "stock": 5 },
+      { "label": "L", "available": false, "stock": 0 },
+      { "label": "XL", "available": false, "stock": 0 }
+    ],
+    "delivery": {
+      "cities": [
+        { "city": "Lahore", "estimatedDays": 3, "shippingCost": 0 },
+        { "city": "Karachi", "estimatedDays": 5, "shippingCost": 250 },
+        { "city": "Islamabad", "estimatedDays": 4, "shippingCost": 200 },
+        { "city": "Other", "estimatedDays": 7, "shippingCost": 400 }
+      ],
+      "expressAvailable": true,
+      "expressSurcharge": 500,
+      "expressDaysReduction": 2
+    },
+    "returnPolicy": "7-day easy return if unused with tags attached",
+    "rating": 4.7,
+    "reviewCount": 78,
+    "tags": ["gharara", "embroidery", "mauve", "mehndi", "festive"]
+  }
+]
